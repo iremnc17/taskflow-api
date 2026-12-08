@@ -1,0 +1,4 @@
+Kod snippet'i
+node_modules/
+.env
+logs/*.log
